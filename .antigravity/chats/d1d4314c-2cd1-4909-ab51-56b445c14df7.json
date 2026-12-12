@@ -64,6 +64,42 @@
       "created_at": "2026-12-12T20:30:09.544Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "0e9644ff-6dbd-49bf-87b0-07961ed1cca6",
+      "role": "agent",
+      "content": "Your workspace is currently empty, so I want to make sure I understand what you need. Did you mean:\n\n1. **Build a Sign In page** for a new web app or site here? If so, let me know what you'd like (e.g., plain HTML/CSS/JS or a framework like React, email/password vs. social login, and any visual style).\n2. **Sign in to GitHub** to connect a repository? If so, tap the GitHub mark at the top of the chat to connect your account and repository.\n3. Something else? Let me know how you'd like to proceed.",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "13aa3201-d6a6-471d-a293-f13ef3e204a9",
+      "created_at": "2026-12-12T20:30:27.179Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "fcf7809a-db6c-4986-bead-f561bb5a7bee",
+      "role": "user",
+      "content": "السلام عليكم ورحمة الله وبركاته",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-12T20:30:57.930Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "365f8ce7-d78e-49c7-8a17-268c189b8ea6",
+      "role": "agent",
+      "content": "وعليكم السلام ورحمة الله وبركاته! أهلاً بك. كيف يمكنني مساعدتك اليوم؟ هل ترغب في إنشاء صفحة تسجيل دخول أم لديك مشروع أو فكرة أخرى نبدأ بها؟",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "fcf7809a-db6c-4986-bead-f561bb5a7bee",
+      "created_at": "2026-12-12T20:31:01.574Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
