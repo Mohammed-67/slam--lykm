@@ -40,6 +40,18 @@
       "created_at": "2026-12-12T20:28:48.382Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "c5282358-686d-41b5-87ba-4dfbeda7836e",
+      "role": "agent",
+      "content": "error: Eligibility check failed: Your current account is not eligible for Antigravity. Verify your account to continue.\n\nAlternatively, try signing in with another personal Google account.\n\nPlease verify your account in your browser to continue:\nhttps://accounts.google.com/v3/signin/continue?plt=AKgnsbsAteT5tFjgLML88HFRnCBggE_ZdOjBsaeqciCsibB8lAxMmwAIztFC2gQtQkQLqnX-K99cecBMHv7StdcN1ABUW05pH2jrIOXa4zW1HLORuGoyfkQFtl43HLszDcRnmbPBfRi3&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser\nEligibility check failed: Your current account is not eligible for Antigravity. Verify your account to continue.\n\nAlternatively, try signing in with another personal Google account.\n\nPlease verify your account in your browser to continue:\nhttps://accounts.google.com/v3/signin/continue?plt=AKgnsbsAteT5tFjgLML88HFRnCBggE_ZdOjBsaeqciCsibB8lAxMmwAIztFC2gQtQkQLqnX-K99cecBMHv7StdcN1ABUW05pH2jrIOXa4zW1HLORuGoyfkQFtl43HLszDcRnmbPBfRi3&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+      "status": "error",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "df469ddd-217d-4d9e-8b9e-3bc2e1248796",
+      "created_at": "2026-12-12T20:28:50.290Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
